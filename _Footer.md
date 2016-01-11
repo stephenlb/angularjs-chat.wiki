@@ -1,1 +1,1 @@
-[AngularJS Chat Home](http://angularjs.chat) | [Twitter](https://twitter.com/stephenlb)
+[AngularJS Chat Home](http://angularjs.chat) | [Twitter](https://twitter.com/stephenlb) | [YouTube](https://www.youtube.com/c/StephenBlum)
